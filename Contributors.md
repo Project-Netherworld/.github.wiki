@@ -12,7 +12,7 @@ Much of the Testing went on in Discord, in which users who agreed to test the ap
 - Gene Anerine 
 - Jack Mac
 - Fork
-- [Daniel Rajakumar](https://github.com/daniel-rajakumar) aka "Elon Musk" 
+- [Daniel Rajakumar](https://github.com/daniel-rajakumar)
 - Alex C 
 - [Collin Schumacher](https://github.com/Collin2024)
 - [Muzamal S](https://github.com/MuzSh) aka "Patrick the Bot Creator" 
